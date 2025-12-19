@@ -15,9 +15,9 @@ function Service() {
     //     .catch(err=>console.log(err));
     // },[]);
 
-    fetch("http://localhost:8080/all")
-    .then(res=>res.json())
-    .then(data=>console.log(data))
+    // fetch("http://localhost:8080/all")
+    // .then(res=>res.json())
+    // .then(data=>console.log(data))
 
     const[savedbook,saveBook] = useState({
         id: 12,
@@ -37,6 +37,25 @@ function Service() {
         .catch(err =>console.log(err))
     }
 
+    // function printName(){
+    //     console.log("Kamal");
+    // }
+
+    // printName();
+
+    // const printName_1 = function(){
+    //     console.log("Kamal_1");
+    // }
+
+    // printName_1();
+
+    // const printName_2=() =>{
+    //     console.log("Kamalaa");
+    // }
+
+    // printName_2();
+
+
     return (
         <>
             <div className="row">
@@ -46,6 +65,9 @@ function Service() {
             <button onClick={submit}>Submit</button>
         </>
     )
+
+    
+
 }
 
 export default Service
